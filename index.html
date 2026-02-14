@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Wisata Danau Toba</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    
+    <header>
+        <video autoplay muted loop class="header-video">
+            <source src="assets/Danautoba.mp4" type="video/mp4">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Danau_Toba.jpg/800px-Danau_Toba.jpg" alt="Danau Toba">
+        </video>
+
+        <div class="header-overlay">
+            <h1>Informasi Wisata Danau Toba</h1>
+            <p>Danau vulkanik terbesar di dunia, destinasi wisata impian di Sumatera Utara, Indonesia.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section id="intro" class="fade-in">
+            <h2>Tentang Danau Toba</h2>
+            <p>
+                Danau Toba adalah danau vulkanik yang terbentuk dari letusan gunung berapi sekitar 
+                75.000 tahun lalu. Dengan luas sekitar 1.145 km², danau ini merupakan salah satu 
+                destinasi wisata terpopuler di Indonesia. Terletak di Provinsi Sumatera Utara, 
+                Danau Toba menawarkan pemandangan alam yang spektakuler, budaya Batak yang kaya, 
+                dan berbagai aktivitas wisata.
+            </p>
+            <img src="assets/danau-toba.jpg" alt="Danau Toba">
+        </section>
+
+        
+        <section id="attractions" class="fade-in">
+            <h2>Atraksi Utama</h2>
+            <ul>
+                <li><strong>Pulau Samosir:</strong> Pulau di tengah danau dengan desa-desa tradisional, situs sejarah, dan budaya Batak.</li>
+                <li><strong>Air Terjun Sipiso-Piso:</strong> Air terjun indah yang jatuh langsung ke danau.</li>
+                <li><strong>Parapat:</strong> Kota kecil sebagai pintu masuk utama ke Danau Toba, dengan pasar dan restoran.</li>
+                <li><strong>Budaya Batak:</strong> Nikmati tarian, musik, dan kuliner khas seperti babi panggang dan ulos.</li>
+            </ul>
+
+            <button onclick="toggleGallery()">Lihat Galeri Gambar</button>
+
+            <div id="gallery" class="gallery hidden">
+                <img src="assets/samosir.jpg" alt="Pulau Samosir">
+                <img src="assets/sipiso.jpg" alt="Air Terjun Sipiso-Piso">
+                <img src="assets/parapat.jpg" alt="Parapat">
+                <img src="assets/budayabatak.jpg" alt="Budaya Batak">
+                <img src="assets/matahari.jpg" alt="Matahari Terbenam Danau Toba">
+            </div>
+        </section>
+
+        
+        <section id="how-to-get" class="fade-in">
+            <h2>Cara Mencapai Danau Toba</h2>
+            <p>
+                Danau Toba dapat diakses melalui Bandara Internasional Kuala Namu di Medan, 
+                kemudian perjalanan darat sekitar 4-5 jam ke Parapat. Alternatifnya, naik bus 
+                atau kereta dari Medan. Dari Jakarta, bisa naik pesawat ke Medan lalu lanjut ke danau.
+            </p>
+            <img src="assets/kuala.jpg" alt="Bandara Kuala Namu">
+        </section>
+
+        
+        <section id="tips" class="fade-in">
+            <h2>Tips Wisata</h2>
+            <ul>
+                <li>Musim terbaik berkunjung: April hingga September (kering).</li>
+                <li>Bawa pakaian hangat karena cuaca bisa dingin di malam hari.</li>
+                <li>Coba aktivitas seperti trekking, berperahu, atau menginap di rumah tradisional Batak.</li>
+                <li>Hormati budaya lokal dan jaga kebersihan lingkungan.</li>
+            </ul>
+            <img src="assets/trekking.jpg" alt="Trekking di Danau Toba">
+        </section>
+    </div>
+
+    
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
